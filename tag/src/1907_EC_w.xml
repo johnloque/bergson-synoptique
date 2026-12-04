@@ -73810,7 +73810,7 @@
                     <w lemma="philosophie" pos="NOUN">philosophie</w>
                     <w lemma="être" pos="AUX">est</w>
                     <w lemma="généralement" pos="ADV">généralement</w>
-                    <w lemma="l’" pos="ADJ">l’</w>
+                    <w lemma="le" pos="DET">l'</w>
                     <w lemma="œuvre" pos="VERB">œuvre</w>
                     <w lemma="de" pos="ADP">d'</w>
                     <w lemma="un" pos="DET">une</w>
@@ -74579,7 +74579,7 @@
                     <w lemma="qui" pos="PRON">qui</w>
                     <w lemma="en" pos="PRON">en</w>
                     <w lemma="rappelle" pos="NOUN">rappelle</w>
-                    <w lemma="l’" pos="ADJ">l’</w>
+                    <w lemma="le" pos="DET">l'</w>
                     <w lemma="origin" pos="ADJ">origine</w>
                     <pc>.</pc>
                     <w lemma="bien" pos="ADV">Bien</w>
@@ -78933,7 +78933,7 @@
                     <w lemma="fait" pos="NOUN">fait</w>
                     <pc>.</pc>
                     <w lemma="Kant" pos="PROPN">Kant</w>
-                    <w lemma="l’" pos="PROPN">l’</w>
+                    <w lemma="l'" pos="PRON">l'</w>
                     <w lemma="avoir" pos="AUX">a</w>
                     <w lemma="mettre" pos="VERB">mis</w>
                     <w lemma="en" pos="ADP">en</w>
@@ -85317,7 +85317,7 @@
                     <pb n="241" facs="http://gallica.bnf.fr/ark:/12148/bpt6k991406s/f261.highres"/>
                     <w lemma="un" pos="DET">un</w>
                     <w lemma="coup" pos="NOUN">coup</w>
-                    <w lemma="d’" pos="VERB">d’</w>
+                    <w lemma="de" pos="ADP">d'</w>
                     <w lemma="œil" pos="PUNCT">œil</w>
                     <pc>,</pc>
                     <w lemma="le" pos="DET">le</w>
@@ -88784,7 +88784,7 @@
                     <pc>,</pc>
                     <w lemma="un" pos="DET">une</w>
                     <w lemma="atmosphère" pos="NOUN">atmosphère</w>
-                    <w lemma="d’" pos="PROPN">d’</w>
+                    <w lemma="de" pos="ADP">d'</w>
                     <w lemma="intellectualité" pos="NOUN">intellectualité</w>
                     <pc>.</pc>
                     <w lemma="le" pos="DET">L'</w>
@@ -96063,7 +96063,7 @@
                     <w lemma="le" pos="DET">les</w>
                     <w lemma="forme" pos="NOUN">formes</w>
                     <w lemma="imprévu" pos="ADJ">imprévues</w>
-                    <w lemma="qu’" pos="PRON">qu’</w>
+                    <w lemma="qu'" pos="PRON">qu'</w>
                     <w lemma="y" pos="PRON">y</w>
                     <w lemma="découpe" pos="VERB">découpe</w>
                     <w lemma="le" pos="DET">la</w>
@@ -96523,7 +96523,7 @@
                     <w lemma="qui" pos="PRON">qui</w>
                     <w lemma="être" pos="AUX">est</w>
                     <w lemma="à" pos="ADP">à</w>
-                    <w lemma="l’" pos="NOUN">l’</w>
+                    <w lemma="le" pos="DET">l'</w>
                     <w lemma="œuvre" pos="PROPN">œuvre</w>
                     <pc>,</pc>
                     <w lemma="comment" pos="ADV">comment</w>
@@ -101296,7 +101296,7 @@
                     <w lemma="être" pos="AUX">est</w>
                     <w lemma="laisser" pos="VERB">laissée</w>
                     <w lemma="et" pos="CCONJ">et</w>
-                    <w lemma="qu’" pos="SCONJ">qu’</w>
+                    <w lemma="que" pos="SCONJ">qu'</w>
                     <w lemma="un" pos="DET">une</w>
                     <w lemma="somme" pos="NOUN">somme</w>
                     <w lemma="plus" pos="ADV">plus</w>
@@ -101610,7 +101610,7 @@
                     <w lemma="ressembler" pos="VERB">ressemblent</w>
                     <w lemma="peut-être" pos="ADV">peut-être</w>
                     <w lemma="moins" pos="ADV">moins</w>
-                    <w lemma="qu’" pos="SCONJ">qu’</w>
+                    <w lemma="que" pos="SCONJ">qu'</w>
                     <w lemma="on" pos="PRON">on</w>
                     <w lemma="ne" pos="ADV">ne</w>
                     <w lemma="le" pos="PRON">le</w>
@@ -109205,7 +109205,7 @@
                     <w lemma="un" pos="DET">un</w>
                     <w lemma="mot" pos="NOUN">mot</w>
                     <pc>,</pc>
-                    <w lemma="qu’" pos="SCONJ">qu’</w>
+                    <w lemma="que" pos="SCONJ">qu'</w>
                     <w lemma="il" pos="PRON">il</w>
                     <w lemma="se" pos="PRON">s'</w>
                     <w lemma="agir" pos="VERB">agisse</w>
@@ -116291,7 +116291,7 @@
                     <w lemma="le" pos="DET">le</w>
                     <w lemma="premier" pos="ADJ">premier</w>
                     <w lemma="coup" pos="NOUN">coup</w>
-                    <w lemma="d’" pos="VERB">d’</w>
+                    <w lemma="de" pos="ADP">d'</w>
                     <w lemma="œil" pos="PUNCT">œil</w>
                     <w lemma="jeter" pos="VERB">jeté</w>
                     <w lemma="sur" pos="ADP">sur</w>
@@ -118899,7 +118899,7 @@
                     <w lemma="inconnu" pos="ADJ">inconnue</w>
                     <pc>,</pc>
                     <w lemma="quell" pos="ADJ">quelle</w>
-                    <w lemma="qu’" pos="SCONJ">qu’</w>
+                    <w lemma="que" pos="SCONJ">qu'</w>
                     <w lemma="lui" pos="PRON">elle</w>
                     <w lemma="être" pos="AUX">soit</w>
                     <pc>,</pc>
@@ -129064,7 +129064,7 @@
                     <pc>:</pc>
                     <w lemma="le" pos="DET">le</w>
                     <w lemma="volume" pos="NOUN">volume</w>
-                    <w lemma="d’" pos="VERB">d’</w>
+                    <w lemma="de" pos="ADP">d'</w>
                     <w lemma="un" pos="DET">un</w>
                     <w lemma="corps" pos="NOUN">corps</w>
                     <pc>,</pc>
@@ -131404,7 +131404,7 @@
                     <w lemma="que" pos="SCONJ">que</w>
                     <pc>,</pc>
                     <w lemma="si" pos="SCONJ">si</w>
-                    <w lemma="l’" pos="NUM">l’</w>
+                    <w lemma="le" pos="DET">l'</w>
                     <w lemma="avenir" pos="NOUN">avenir</w>
                     <w lemma="être" pos="AUX">est</w>
                     <w lemma="condamner" pos="VERB">condamné</w>
@@ -140716,7 +140716,7 @@
                     <w lemma="attraction" pos="NOUN">attraction</w>
                     <w lemma="puissant" pos="ADJ">puissante</w>
                     <w lemma="que" pos="SCONJ">que</w>
-                    <w lemma="l’" pos="NUM">l’</w>
+                    <w lemma="le" pos="DET">l'</w>
                     <w lemma="évolutionnisme" pos="NOUN">évolutionnisme</w>
                     <w lemma="spencérien" pos="ADJ">spencérien</w>
                     <w lemma="avoir" pos="AUX">a</w>
@@ -140826,7 +140826,7 @@
                     <w lemma="bien" pos="ADV">bien</w>
                     <w lemma="le" pos="DET">le</w>
                     <w lemma="nom" pos="NOUN">nom</w>
-                    <w lemma="d’" pos="VERB">d’</w>
+                    <w lemma="de" pos="ADP">d'</w>
                     <w lemma="évolutionnisme" pos="NOUN">évolutionnisme</w>
                     <pc>;</pc>
                     <w lemma="lui" pos="PRON">elle</w>
@@ -143109,7 +143109,7 @@
                     <w lemma="en" pos="ADP">en</w>
                     <w lemma="général" pos="NOUN">général</w>
                     <pc>,</pc>
-                    <w lemma="l’" pos="NUM">l’</w>
+                    <w lemma="le" pos="DET">l'</w>
                     <w lemma="évolutionnisme" pos="NOUN">évolutionnisme</w>
                     <w lemma="vrai" pos="ADJ">vrai</w>
                     <pc>,</pc>
