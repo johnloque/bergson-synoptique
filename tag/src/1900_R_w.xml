@@ -368,7 +368,7 @@
             </p>
         </front>
         <body>
-            <div>
+            <div type="chapter" n="1">
                 <pb n="1" facs="http://gallica.bnf.fr/ark:/12148/bpt6k205311/f11.highres"/>
                 <head>Du comique en général. Le comique des formes et le comiques des mouvements.
                     Force d'expansion du comique</head>

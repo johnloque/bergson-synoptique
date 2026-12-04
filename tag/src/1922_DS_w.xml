@@ -38,7 +38,7 @@
     </teiHeader>
     <text>
         <front>
-            <div>
+            <div type="preface">
                 <pb facs="https://gallica.bnf.fr/ark:/12148/bpt6k9678p/f11.highres"/>
                 <head>Préface</head>
                 <p n="1">
@@ -884,7 +884,7 @@
                     <pc>.</pc>
                 </p>
             </div>
-            <div>
+            <div type="avant-propos">
                 <pb facs="https://gallica.bnf.fr/ark:/12148/bpt6k9678p/f14.highres"/>
                 <head>Avant-propos de la deuxième édition (1923)</head>
                 <p n="4">

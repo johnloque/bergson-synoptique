@@ -38,7 +38,7 @@
     </teiHeader>
     <text>
         <front>
-            <div>
+            <div type="preface">
                 <pb facs="https://gallica.bnf.fr/ark:/12148/bpt6k9678p/f11.highres"/>
                 <head>Préface</head>
                 <p>Quelques mots sur l'origine de ce travail en feront comprendre l'intention. Nous
@@ -105,7 +105,7 @@
                     s'y placer elle-même, quand elle veut qu'une des coordonnées représente
                     effectivement le temps.</p>
             </div>
-            <div>
+            <div type="avant-propos">
                 <pb facs="https://gallica.bnf.fr/ark:/12148/bpt6k9678p/f14.highres"/>
                 <head>Avant-propos de la deuxième édition (1923)</head>
                 <p>Le texte de cette seconde édition est identique à celui de la première, mais nous
